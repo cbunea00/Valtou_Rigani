@@ -291,7 +291,7 @@ html.lang-both .name-gr,html.lang-both .desc-gr,html.lang-both .section-title-gr
           <div class="extras-table">
             <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Coca Cola / Zero / Sprite / Fanta / Soda</span><span class="extras-name-gr">Coca Cola / Zero / Sprite / Fanta / Soda</span><span class="d-note">330ml</span></div><div class="extras-price">€2.50</div></div>
             <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Ice Tea "Fuzetea"</span><span class="extras-name-gr">Ice Tea "Fuzetea"</span><span class="d-note">330ml</span></div><div class="extras-price">€2.50</div></div>
-            <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Water Kykkos</span><span class="extras-name-gr">Water Kykkos</span><span class="d-note">1L</span></div><div class="extras-price">€3.00</div></div>
+            <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Water Kykkos</span><span class="extras-name-gr">Water Kykkos</span><span class="d-note">1L</span></div><div class="extras-price">€3.50</div></div>
             <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Juice in carton "Lanitis"</span><span class="extras-name-gr">Juice in carton "Lanitis"</span><span class="d-note">250ml</span></div><div class="extras-price">€2.50</div></div>
             <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Homemade Lemonade with Ginger</span><span class="extras-name-gr">Homemade Lemonade with Ginger</span></div><div class="extras-price">€3.50</div></div>
             <div class="extras-row"><div class="extras-name"><span class="extras-name-en">Sparkling Water "Souroti"</span><span class="extras-name-gr">Sparkling Water "Souroti"</span></div><div class="extras-price">€2.50</div></div>
@@ -471,15 +471,15 @@ document.getElementById('footer-logo').innerHTML=`<img src="${IMGS.logo}" alt="�
 
 const MENU = {
   extrasCards:[
-    {img:"extras_fries",nameEn:"Fresh Fried Potatoes",nameGr:"Φρέσκιες Τηγανητές Πατάτες",descEn:"",descGr:"",price:"€3.50",priceNote:""},
-    {img:"extras_pitta",nameEn:"Greek Pitta",nameGr:"Ελληνική Πίττα",descEn:"",descGr:"",price:"€1.30",priceNote:""},
-    {img:"extras_cypriot_pitta",nameEn:"Cypriot Pitta Crisps Sprinkled with Fresh Oregano",nameGr:"Τραγανή Κυπριακή Πίττα με Ρίγανη",descEn:"",descGr:"",price:"€1.30",priceNote:""},
+    {img:"extras_fries",nameEn:"Fresh Fried Potatoes",nameGr:"Φρέσκιες Τηγανητές Πατάτες",descEn:"",descGr:"",price:"€4.00",priceNote:""},
+    {img:"extras_pitta",nameEn:"Greek Pitta",nameGr:"Ελληνική Πίττα",descEn:"",descGr:"",price:"€1.50",priceNote:""},
+    {img:"extras_cypriot_pitta",nameEn:"Cypriot Pitta Crisps Sprinkled with Fresh Oregano",nameGr:"Τραγανή Κυπριακή Πίττα με Ρίγανη",descEn:"",descGr:"",price:"€1.50",priceNote:""},
     {img:"extras_yogurt",nameEn:"Yogurt",nameGr:"Γιαούρτι",descEn:"",descGr:"",price:"€2.50",priceNote:""},
-    {img:"extras_halloumi",nameEn:"Halloumi (piece)",nameGr:"Χαλούμι (τμχ)",descEn:"",descGr:"",price:"€1.50",priceNote:""},
+    {img:"extras_halloumi",nameEn:"Halloumi (piece)",nameGr:"Χαλούμι (τμχ)",descEn:"",descGr:"",price:"€1.60",priceNote:""},
     {img:"extras_feta_cheese",nameEn:"Feta Cheese with Olive Oil and Oregano",nameGr:"Φέτα Λαδορίγανη",descEn:"",descGr:"",price:"€3.00",priceNote:""},
   ],
   dips:[
-    {img:"dip_combination",featured:true,nameEn:"Combination of all our homemade dips served with greek and cypriot pitta bread",nameGr:"Συλλογή όλων των σπιτικών αλοιφών με συνοδεία Ελληνικής και Κυπριακής πίττας",descEn:"",descGr:"",price:"€8.30",priceNote:""},
+    {img:"dip_combination",featured:true,nameEn:"Combination of all our homemade dips served with greek and cypriot pitta bread",nameGr:"Συλλογή όλων των σπιτικών αλοιφών με συνοδεία Ελληνικής και Κυπριακής πίττας",descEn:"",descGr:"",price:"€8.50",priceNote:""},
     {img:"dip_tzatziki",nameEn:"Tzatziki",nameGr:"Τζατζίκι",descEn:"",descGr:"",price:"€1.40",priceNote:""},
     {img:"dip_spicy_feta",nameEn:"Spicy Feta Dip",nameGr:"Τυροκαυτερή",descEn:"",descGr:"",price:"€1.40",priceNote:""},
     {img:"dip_hummus",nameEn:"Hummus",nameGr:"Χούμους",descEn:"",descGr:"",price:"€1.40",priceNote:""},
@@ -492,49 +492,49 @@ const MENU = {
       nameEn:"Platter for 2",nameGr:"Ποικιλία για 2",
       descEn:"4 souvlaki of your choice, sausage, pork burger, chicken burger, halloumi, mushroom skewer, potato salad, 2 spreads of your choice, potatoes and pittas.",
       descGr:"4 σουβλάκια επιλογής, λουκάνικο, μπιφτέκι χοιρινό, κοτομπίφτεκο, χαλούμι, καλαμάκι μανιτάρι, πατατοσαλάτα, 2 αλοιφές επιλογής, πατάτες, πίττες.",
-      price:"€25.00",priceNote:"serves 2"},
+      price:"€27.00",priceNote:"serves 2"},
   ],
   salads:[
-    {img:"village_salad",featured:true,badge:"Classic",nameEn:"Village Salad",nameGr:"Σαλάτα του Χωριού",descEn:"",descGr:"",price:"€7.90",priceNote:""},
-    {img:"ntakos",nameEn:"Dakos Salad with Fresh Oregano",nameGr:"Ντάκος με Φρέσκα Ρίγανη",descEn:"",descGr:"",price:"€7.90",priceNote:""},
-    {img:"salad_figs",nameEn:"Rocket salad with sun dried figs and manouri cheese",nameGr:"Σαλάτα με Ρόκα, Παστά Σύκα και Μανούρι",descEn:"",descGr:"",price:"€7.90",priceNote:""},
-    {img:"potato_salad",nameEn:"Lemony Potato Salad with Capers",nameGr:"Πατατοσαλάτα με Κάπαρη",descEn:"",descGr:"",price:"€7.90",priceNote:""},
-    {img:"cabbage_salad",nameEn:"Cabbage, Carrot and Green Apple Salad",nameGr:"Λάχανο, Καρότο και Πράσινο Μήλο",descEn:"",descGr:"",price:"€7.90",priceNote:""},
-    {img:"green_salad",badge:"Seasonal",nameEn:"Mixed green salad with goat cheese, orange and roasted hazelnuts",nameGr:"Ανάμικτα Φύλλα με Φινόκιο, Κατσικίσιο Τυρί, Πορτοκάλι και Καβουρδισμένα Φουντούκια",descEn:"",descGr:"",price:"€8.40",priceNote:""},
+    {img:"village_salad",featured:true,badge:"Classic",nameEn:"Village Salad",nameGr:"Σαλάτα του Χωριού",descEn:"",descGr:"",price:"€8.50",priceNote:""},
+    {img:"ntakos",nameEn:"Dakos Salad with Fresh Oregano",nameGr:"Ντάκος με Φρέσκα Ρίγανη",descEn:"",descGr:"",price:"€8.50",priceNote:""},
+    {img:"salad_figs",nameEn:"Rocket salad with sun dried figs and manouri cheese",nameGr:"Σαλάτα με Ρόκα, Παστά Σύκα και Μανούρι",descEn:"",descGr:"",price:"€8.50",priceNote:""},
+    {img:"potato_salad",nameEn:"Lemony Potato Salad with Capers",nameGr:"Πατατοσαλάτα με Κάπαρη",descEn:"",descGr:"",price:"€8.50",priceNote:""},
+    {img:"cabbage_salad",nameEn:"Cabbage, Carrot and Green Apple Salad",nameGr:"Λάχανο, Καρότο και Πράσινο Μήλο",descEn:"",descGr:"",price:"€8.50",priceNote:""},
+    {img:"green_salad",badge:"Seasonal",nameEn:"Mixed green salad with goat cheese, orange and roasted hazelnuts",nameGr:"Ανάμικτα Φύλλα με Φινόκιο, Κατσικίσιο Τυρί, Πορτοκάλι και Καβουρδισμένα Φουντούκια",descEn:"",descGr:"",price:"€8.50",priceNote:""},
   ],
   starters:[
-    {img:"feta",badge:"Chef's Pick",featured:true,nameEn:"Feta Wrapped in Filo with Honey & Sesame",nameGr:"Φακελωμένη Φέτα με Μέλι και Σησάμι",descEn:"",descGr:"",price:"€4.80",priceNote:""},
-    {img:"florina_peppers",nameEn:"Roasted Florina Peppers with Feta Dressing",nameGr:"Ψητές Πιπεριές Φλωρίνης με Σως Φέτας",descEn:"",descGr:"",price:"€4.90",priceNote:""},
-    {img:"mushroom_skewer2",nameEn:"Grilled Mushrooms on Skewer",nameGr:"Καλαμάκι Μανιτάρι",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
+    {img:"feta",badge:"Chef's Pick",featured:true,nameEn:"Feta Wrapped in Filo with Honey & Sesame",nameGr:"Φακελωμένη Φέτα με Μέλι και Σησάμι",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"florina_peppers",nameEn:"Roasted Florina Peppers with Feta Dressing",nameGr:"Ψητές Πιπεριές Φλωρίνης με Σως Φέτας",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"mushroom_skewer2",nameEn:"Grilled Mushrooms on Skewer",nameGr:"Καλαμάκι Μανιτάρι",descEn:"",descGr:"",price:"€2.50",priceNote:"per skewer"},
     
-    {img:"zucchini",nameEn:"Courgette Fritters",nameGr:"Χειροποίητοι Κολοκυθοκεφτέδες",descEn:"",descGr:"",price:"€4.70",priceNote:""},
-    {img:"fried_halloumi",nameEn:"Fried Halloumi with Pomegranate Yogurt Dressing",nameGr:"Χαλούμι Τηγανητό με Σάλτσα Γιαούρτι-Ρόδι",descEn:"",descGr:"",price:"€4.80",priceNote:""},
-    {img:"courgette",nameEn:"Crispy Courgette Ribbons",nameGr:"Κολοκυθάκια Τηγανητά",descEn:"",descGr:"",price:"€4.90",priceNote:""},
-    {img:"chicken_liver",nameEn:"Chicken Liver Finished with White Wine",nameGr:"Συκωτάκι Τηγανιά",descEn:"",descGr:"",price:"€4.90",priceNote:""},
-    {img:"saganaki",nameEn:"Saganaki Cheese",nameGr:"Σαγανάκι Τυρί",descEn:"",descGr:"",price:"€4.80",priceNote:""},
-    {img:"cheese_croquettes_new",badge:"Popular",nameEn:"Cheese Croquettes with Marmalade Sauce",nameGr:"Χειροποίητες Τυροκροκέτες με Μαρμελάδα",descEn:"",descGr:"",price:"€4.90",priceNote:""},
-    {img:"roasted_eggplant",nameEn:"Roasted Eggplant with Tahini and Herbs",nameGr:"Μελιτζάνα Ψητή με Σως Ταχίνης και Μυρωδικά",descEn:"",descGr:"",price:"€4.90",priceNote:""},
+    {img:"zucchini",nameEn:"Courgette Fritters",nameGr:"Χειροποίητοι Κολοκυθοκεφτέδες",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"fried_halloumi",nameEn:"Fried Halloumi with Pomegranate Yogurt Dressing",nameGr:"Χαλούμι Τηγανητό με Σάλτσα Γιαούρτι-Ρόδι",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"courgette",nameEn:"Crispy Courgette Ribbons",nameGr:"Κολοκυθάκια Τηγανητά",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"chicken_liver",nameEn:"Chicken Liver Finished with White Wine",nameGr:"Συκωτάκι Τηγανιά",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"saganaki",nameEn:"Saganaki Cheese",nameGr:"Σαγανάκι Τυρί",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"cheese_croquettes_new",badge:"Popular",nameEn:"Cheese Croquettes with Marmalade Sauce",nameGr:"Χειροποίητες Τυροκροκέτες με Μαρμελάδα",descEn:"",descGr:"",price:"€5.20",priceNote:""},
+    {img:"roasted_eggplant",nameEn:"Roasted Eggplant with Tahini and Herbs",nameGr:"Μελιτζάνα Ψητή με Σως Ταχίνης και Μυρωδικά",descEn:"",descGr:"",price:"€5.20",priceNote:""},
   ],
   grill:[
     {img:"kebab_featured",featured:true,nameEn:"On the Charcoal",nameGr:"Στα Κάρβουνα",descEn:"",descGr:"",price:"",priceNote:""},
-    {img:"souvlaki",nameEn:"Pork Souvlaki",nameGr:"Σουβλάκι Χοιρινό",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
-    {img:"chicken_souvlaki",nameEn:"Chicken Souvlaki",nameGr:"Σουβλάκι Κοτόπουλο",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
-    {img:"pork_burger2",nameEn:"Individual Homemade Pork Burger",nameGr:"Σπιτικό Μπιφτέκι Χοιρινό",descEn:"",descGr:"",price:"€2.00",priceNote:"per piece"},
-    {img:"chicken_burger",nameEn:"Individual Homemade Chicken Burger",nameGr:"Σπιτικό Κοτομπίφτεκο",descEn:"",descGr:"",price:"€2.00",priceNote:"per piece"},
-    {img:"pancetta",nameEn:"Pork Pancetta",nameGr:"Πανσέτα",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
-    {img:"kebab",nameEn:"Kebab",nameGr:"Κεμπάπ",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
-    {img:"kebab_yogurt",badge:"Chef's Pick",nameEn:"Kebab Giaourtlou",nameGr:"Κεμπάπ Γιαουρτλού",descEn:"",descGr:"",price:"€6.80",priceNote:""},
-    {img:"sausage",nameEn:"Pork Greek Village Sausage",nameGr:"Χωριάτικο Ελληνικό Λουκάνικο",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
+    {img:"souvlaki",nameEn:"Pork Souvlaki",nameGr:"Σουβλάκι Χοιρινό",descEn:"",descGr:"",price:"€2.40",priceNote:"per skewer"},
+    {img:"chicken_souvlaki",nameEn:"Chicken Souvlaki",nameGr:"Σουβλάκι Κοτόπουλο",descEn:"",descGr:"",price:"€2.40",priceNote:"per skewer"},
+    {img:"pork_burger2",nameEn:"Individual Homemade Pork Burger",nameGr:"Σπιτικό Μπιφτέκι Χοιρινό",descEn:"",descGr:"",price:"€2.10",priceNote:"per piece"},
+    {img:"chicken_burger",nameEn:"Individual Homemade Chicken Burger",nameGr:"Σπιτικό Κοτομπίφτεκο",descEn:"",descGr:"",price:"€2.10",priceNote:"per piece"},
+    {img:"pancetta",nameEn:"Pork Pancetta",nameGr:"Πανσέτα",descEn:"",descGr:"",price:"€2.40",priceNote:"per skewer"},
+    {img:"kebab",nameEn:"Kebab",nameGr:"Κεμπάπ",descEn:"",descGr:"",price:"€2.40",priceNote:"per skewer"},
+    {img:"kebab_yogurt",badge:"Chef's Pick",nameEn:"Kebab Giaourtlou",nameGr:"Κεμπάπ Γιαουρτλού",descEn:"",descGr:"",price:"€7.10",priceNote:""},
+    {img:"sausage",nameEn:"Pork Greek Village Sausage",nameGr:"Χωριάτικο Ελληνικό Λουκάνικο",descEn:"",descGr:"",price:"€2.40",priceNote:"per skewer"},
     {img:"pork_chop",nameEn:"Juicy Pork Chop with Fries and Salad",nameGr:"Ζουμερή Μπριζόλα με Πατάτες και Σαλάτα",descEn:"",descGr:"",price:"€14.50",priceNote:""},
-    {img:"lamb_chops",badge:"500g / 1kg",nameEn:"Lamb Chops",nameGr:"Παϊδάκια Αρνίσια",descEn:"",descGr:"",price:"€18.00",priceNote:"500g · €34/1kg"},
-    {img:"sheftalia2",badge:"Cypriot Classic",nameEn:"Pork Seftalia on Skewer",nameGr:"Καλαμάκι Σεφταλιά",descEn:"",descGr:"",price:"€2.30",priceNote:"per skewer"},
+    {img:"lamb_chops",badge:"500g / 1kg",nameEn:"Lamb Chops",nameGr:"Παϊδάκια Αρνίσια",descEn:"",descGr:"",price:"€19.00",priceNote:"500g · €36/1kg"},
+    {img:"sheftalia2",badge:"Cypriot Classic",nameEn:"Pork Seftalia on Skewer",nameGr:"Καλαμάκι Σεφταλιά",descEn:"",descGr:"",price:"€2.40",priceNote:"per skewer"},
   ],
   desserts:[
-    {img:"pitta_icecream2",featured:true,nameEn:"Pitta with honey and vanilla ice cream",nameGr:"Πίττα της σάτζιης με παγωτό βανίλια",descEn:"",descGr:"",price:"€5.30",priceNote:""},
-    {img:"kataifi",nameEn:"Kataifi with Cream in a Jar",nameGr:"Εκμέκ Κανταΐφι",descEn:"",descGr:"",price:"€4.50",priceNote:""},
-    {img:"kaimaki",nameEn:"Kaimaki Ice Cream with Sour Cherries in Syrup",nameGr:"Παγωτό Καϊμάκι με Γλυκό Βύσσινο",descEn:"",descGr:"",price:"€4.50",priceNote:""},
-    {img:"hot_choc",badge:"Must Try",nameEn:"Warm chocolate pie with vanilla ice cream",nameGr:"Ζεστή σοκολατόπιτα με παγωτό βανίλια",descEn:"",descGr:"",price:"€5.30",priceNote:""},
-    {img:"baklava",nameEn:"Baklava",nameGr:"Μπακλαβάς",descEn:"",descGr:"",price:"€4.50",priceNote:""},
+    {img:"pitta_icecream2",featured:true,nameEn:"Pitta with honey and vanilla ice cream",nameGr:"Πίττα της σάτζιης με παγωτό βανίλια",descEn:"",descGr:"",price:"€6.00",priceNote:""},
+    {img:"kataifi",nameEn:"Kataifi with Cream in a Jar",nameGr:"Εκμέκ Κανταΐφι",descEn:"",descGr:"",price:"€5.50",priceNote:""},
+    {img:"kaimaki",nameEn:"Kaimaki Ice Cream with Sour Cherries in Syrup",nameGr:"Παγωτό Καϊμάκι με Γλυκό Βύσσινο",descEn:"",descGr:"",price:"€5.00",priceNote:""},
+    {img:"hot_choc",badge:"Must Try",nameEn:"Warm chocolate pie with vanilla ice cream",nameGr:"Ζεστή σοκολατόπιτα με παγωτό βανίλια",descEn:"",descGr:"",price:"€6.00",priceNote:""},
+    {img:"baklava",nameEn:"Baklava",nameGr:"Μπακλαβάς",descEn:"",descGr:"",price:"€5.00",priceNote:""},
   ]
 };
 
